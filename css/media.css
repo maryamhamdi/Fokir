@@ -1,0 +1,327 @@
+@media screen and (max-width: 922px) {
+   .header{
+    padding: 1.5rem 0%;   
+   }
+   
+}
+@media (max-width: 1000px) {
+     .icons{
+      display: inline-flex;
+    }
+
+    #check:checked~.icons #menu-icon{
+   display: none;
+    }
+
+   .icons #close-icon{
+      display: none;
+    }
+  
+      #check:checked~.icons #close-icon{
+      display: block;
+    }
+
+    .navbar {
+      position: absolute;
+      top: 100%;
+      left: 0;
+      width: 100%;
+      height: 0;
+      background-color: rgb(34 33 33);
+      box-shadow: 0,5rem 1rem rgba(0, 0, 0, .1);
+      transition: .3s ease;
+      overflow: hidden;
+    }
+
+   #check:checked~.navbar{
+        height: 21.7rem;
+   }
+
+    .navbar a{
+      display: block;
+      font-size: 1.1rem;
+      margin: 1.5rem 0;
+      text-align: center;
+      transform: translateY(-50px);
+      transition: .3s ease;
+    }
+    #check:checked~.navbar a{
+    transform: translateY(0);
+   } 
+}
+
+
+@media (min-width: 1200px) and (max-width: 1500px) {
+.about .about-contant{
+ float: right;
+ width: 56%;
+ }    
+ .services .services-items .item{
+   width: 25%;
+   float: left;
+}
+.services .services-items .item h3{
+   font-size: 24px;
+   font-weight: 600;
+   margin-bottom: 0;
+}
+.services .services-items .item p{
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 25px;
+}
+.container{
+  width: 90%;
+}    
+}
+
+/* Normal desktop :992px. */
+@media (min-width: 992px) and (max-width: 1199px) {
+  .about .about-contant .about-list ul li{
+   padding-block: 5px;
+  font-size: 13px;
+ }
+.about .about-contant{
+ float: right;
+ width: 45%;
+ }    
+.about .about-img{
+float: left;
+width: 45%;
+ }
+.about button{
+  padding-block: 10px;
+  padding-inline: 25px;
+  border: #FF305B;
+  border-radius: 5px;
+  background-color: #FF305B;
+  color: #fff;
+  font-size: 15px;
+ }
+.services .services-items .item h3{
+   font-size: 18px;
+   font-weight: 600;
+}
+.services .services-items .item{
+  width: 25%;
+  float: left;
+}
+.services .services-items .item p{
+  font-size: 13px;
+   font-weight: 400;
+}
+.container{
+  width: 90%;
+}
+}
+ 
+/* Tablet desktop :768px. */
+@media (min-width: 768px) and (max-width: 991px) {
+   .about .about-img img{
+    width: 100%;
+   }
+   .about .about-contant p{
+    font-size: small;
+    padding: 0px;
+   }
+     .about .about-contant .about-list ul li{
+   padding-block: 5px;
+  font-size: smaller;
+ }
+.about .about-contant{
+ float: right;
+        width: 50%;
+ }    
+.about .about-img{
+float: left;
+width: 40%;
+ }
+ .about .about-img{ 
+  border: 0px;
+ }
+ .about button{
+  padding-block: 10px;
+  padding-inline: 20px;
+  border: #FF305B;
+  border-radius: 5px;
+  background-color: #FF305B;
+  color: #fff;
+  font-size: 15px;
+ }
+.about .about-contant p{
+  font-size: 12px;
+ }
+  .about .about-contant .about-list ul li{
+   padding-block: 5px;
+  font-size: 12px;
+ }
+.services .services-items .item h3{
+   font-size: 21px;
+   font-weight: 600;
+}
+.services .services-items .item{
+  width: 50%;
+  float: left;
+}
+.services .services-items .item p{
+        font-size: 14px;
+}
+.padding-section-services{
+      padding-bottom: 30rem;
+}
+
+}
+
+ 
+/* small mobile :320px. */
+@media (max-width: 767px) {
+.container {width: 90%;}
+.slider {
+    width: 24rem;
+    height: 30rem;
+    margin: 40px 20px;
+    position: relative;
+    overflow: hidden;
+    background: transparent;
+    border-radius: 10px;
+}
+.navigation {
+    position: absolute;
+    bottom: 4px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 10px;
+}
+    .feedback .feedback-box .feedback-image {
+        width: 60%;
+        float: left;
+        padding: 1rem 0px 0px 6rem;
+    }
+    .feedback .feedback-box .feedback-content {
+    width: 100%;
+    float: right;
+}
+.home .home-content h4{
+        font-weight: bolder;
+        font-size: 15px;
+  }
+.about .about-contant{
+padding-top: 2rem;
+text-align: start;
+ width: 100%;
+ }  
+ .about .about-contant p{
+  padding-block: 0px; 
+ }  
+.about .about-img{
+width: 85%;
+ }
+.about .about-img{ 
+  border: 0px;
+ }
+ .about button{
+  padding-block: 15px;
+  padding-inline: 20px;
+  border: #FF305B;
+  border-radius: 5px;
+  background-color: #FF305B;
+  color: #fff;
+  font-size: 15px;
+ }  
+.about .about-contant .about-list ul li{
+  width: 100%;
+ }
+.about .about-contant .about-list .list-two{
+  width: 100%;
+ }
+ .home .home-content h1{
+           font-size: 37px;
+}
+.padding-section-services{
+      padding-bottom: 60rem;
+}
+ .services .services-items .item{
+  width: 100%;
+  float: left;
+  padding-block: 20px;
+}
+.services .services-items .item h3{
+   font-size: 25px;
+   font-weight: 600;
+}
+.services .services-items .item p{
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 25px;
+}
+.about .about-contant .about-list .list-one {
+    width: 100%;
+    float: left;
+}
+.portfolio .portfolio-items .images {
+    width: 100%;
+    margin: 20px;
+}
+.portfolio .portfolio-menu ul li {
+    float: left;
+    padding-inline: 10px;
+}
+.counter{
+  height: 150vh;
+}
+.counter .counter-items .count {
+    width: 100%;
+      height: 100%;
+}
+.blog .blog-item .crad {
+    width: 98%;
+    margin: 20px;
+}
+.contact .contact-box form {
+    width: 100%;
+}
+.contact .contact-box form .input-group .input-1 {
+    width: 100%;
+    margin-bottom: 15px;
+    padding-right: 0px;
+}
+.contact .contact-box {
+  padding-block: 0;
+}
+.contact .contact-box form .input-group .input-2 {
+    width: 100%;
+}
+.contact .contact-box form button {
+        padding-block: 18px;
+        padding-inline: 24px;
+}
+}
+
+
+/* Large Mobile :480px. */
+@media only screen and (min-width: 480px) and (max-width: 767px) {
+.header-content h1{
+  font-size: 10px;
+}
+.services .services-items .item h3{
+   font-size: 21px;
+   font-weight: 600;
+}
+.container{
+  width: 70%;
+}
+.services .services-items .item{
+  width: 100%;
+  float: left;
+}
+.services .services-items .item p{
+        font-size: 14px;
+}
+.padding-section-services{
+      padding-bottom: 55rem;
+}
+
+}
+
+
